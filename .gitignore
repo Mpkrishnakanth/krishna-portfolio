@@ -12,3 +12,4 @@ git add .gitignore
 
 # commit cleaned repo
 git commit -m "Remove node_modules from repo and add .gitignore"
+node_modules/
