@@ -1,0 +1,14 @@
+# create or update .gitignore
+echo "node_modules/" >> .gitignore
+echo "dist/" >> .gitignore
+echo ".env" >> .gitignore
+
+# remove node_modules and other ignored files from git index (keeps files locally)
+git rm -r --cached node_modules || true
+git rm -r --cached dist || true
+
+# stage .gitignore and other changes
+git add .gitignore
+
+# commit cleaned repo
+git commit -m "Remove node_modules from repo and add .gitignore"
