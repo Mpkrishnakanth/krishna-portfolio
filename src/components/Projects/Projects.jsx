@@ -16,7 +16,7 @@ const Projects = () => {
         'Designed and delivered an interactive Power BI dashboard for AtliQ Technologies to analyze over 50,000 sales transactions across regions and product lines. Cleaned and modeled data in Excel and Power BI to track key KPIs such as revenue, contribution margin, and sales vs. target, reducing manual reporting time by 60%. Generated actionable insights that helped refine sales strategies, driving a 15% performance improvement in underperforming regions.',
       technologies: ['Power BI', 'Power Query', 'DAX', 'Microsoft Excel'],
       image: astralMindsImg,
-      github: 'https://github.com/Preethi0602/astral-minds' 
+      // github: 'https://github.com/' 
     },
     {
         id: 2,
@@ -26,7 +26,7 @@ const Projects = () => {
           'Built a comprehensive Power BI supply chain dashboard analyzing 100,000+ delivery records across three major cities to monitor key performance metrics. Cleaned and transformed raw data using SQL and DAX to develop a flexible data model enabling in-depth analysis of product, customer, and city-level trends. The dashboard helped identify late and incomplete deliveries, improving OTIF by 20%, and became a key decision-making tool that contributed to a 25% increase in distributor contract renewals through enhanced delivery reliability.',
         technologies: ['Power BI', 'SQL', 'DAX'],
         image: ld,
-        github: 'https://github.com/Preethi0602/literary-delights' 
+        // github: 'https://github.com/' 
       }
     
   ];
