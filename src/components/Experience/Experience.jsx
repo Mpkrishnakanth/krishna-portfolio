@@ -16,7 +16,7 @@ const Experience = () => {
       duration: 'December 2024 - May 2026',
       logo: asuLogo,
       responsibilities: [
-        'Serving as a Teaching Associate for the Information Assurance and Security course, leading interactive sessions, developing targeted educational resources, and offering personalized guidance to enhance student understanding of cybersecurity principles and analytics insights.',
+        'Serving as a Teaching Associate for the Information Assurance and Security, Decision Models for Supply Chain Management, Business for Statistics course, leading interactive sessions, developing targeted educational resources, and offering personalized guidance to enhance student understanding of cybersecurity principles and analytics insights.',
         
       ]
     },
