@@ -3,53 +3,32 @@ import { FaGithub, FaRocket } from 'react-icons/fa';
 import './Projects.css';
 
 
-import astralMindsImg from '../../assets/viberr.png';
-import Paas from '../../assets/Paas.png';
-import Iaas from '../../assets/Iaas.png';
-import ld from '../../assets/fresh-burger.png';
+import astralMindsImg from '../../assets/P1.png';
+import ld from '../../assets/P2.png';
 
 const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'Astral Minds',
-      date: 'Feb 2022',
+      title: 'Sales Insights Dashboard',
+      date: 'Jun 2025',
       description:
-        'A full-stack community platform for sharing knowledge and insights about space and celestial objects. Built with React, Node.js, Express, and MongoDB, featuring secure CRUD operations and RESTful APIs.',
-      technologies: ['ReactJS', 'Node.js', 'Express.js', 'MongoDB'],
+        'Designed and delivered an interactive Power BI dashboard for AtliQ Technologies to analyze over 50,000 sales transactions across regions and product lines. Cleaned and modeled data in Excel and Power BI to track key KPIs such as revenue, contribution margin, and sales vs. target, reducing manual reporting time by 60%. Generated actionable insights that helped refine sales strategies, driving a 15% performance improvement in underperforming regions.',
+      technologies: ['Power BI', 'Power Query', 'DAX', 'Microsoft Excel'],
       image: astralMindsImg,
       github: 'https://github.com/Preethi0602/astral-minds' 
     },
     {
         id: 2,
-        title: 'Literary Delights',
-        date: 'Feb 2022',
+        title: 'Supply Chain Insights Dashboard ',
+        date: 'Dec 2025',
         description:
-          'A full-stack community platform for sharing knowledge and insights about space and celestial objects. Built with React, Node.js, Express, and MongoDB, featuring secure CRUD operations and RESTful APIs.',
-        technologies: ['ReactJS', 'Node.js', 'Express.js', 'MongoDB'],
+          'Built a comprehensive Power BI supply chain dashboard analyzing 100,000+ delivery records across three major cities to monitor key performance metrics. Cleaned and transformed raw data using SQL and DAX to develop a flexible data model enabling in-depth analysis of product, customer, and city-level trends. The dashboard helped identify late and incomplete deliveries, improving OTIF by 20%, and became a key decision-making tool that contributed to a 25% increase in distributor contract renewals through enhanced delivery reliability.',
+        technologies: ['Power BI', 'SQL', 'DAX'],
         image: ld,
         github: 'https://github.com/Preethi0602/literary-delights' 
-      },
-    {
-      id: 3,
-      title: 'Serverless Video Processing Pipeline (PaaS)',
-      date: 'Apr 2025',
-      description:
-        'Designed a serverless, event-driven AWS pipeline using Lambda, S3, and ECS Fargate to process 100+ video datasets asynchronously, achieving ~300ms per frame analysis with ResNet-34 CNN.',
-      technologies: ['AWS Lambda', 'S3', 'ECS Fargate', 'Python', 'CNN'],
-      image: Paas,
-      github: null
-    },
-    {
-      id: 4,
-      title: 'Elastic Image Recognition (IaaS)',
-      date: 'Feb 2025',
-      description:
-        'Built a multi-tier elastic image classification system on AWS using EC2, S3, SQS, and DynamoDB with custom autoscaling, supporting 1000+ concurrent requests with sub-200ms latency.',
-      technologies: ['Python', 'PostgreSQL', 'EC2', 'S3', 'SQS', 'DynamoDB'],
-      image: Iaas,
-      github: null
-    }
+      }
+    
   ];
 
   return (

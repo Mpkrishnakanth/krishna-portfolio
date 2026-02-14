@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope, FaDownload } from 'react-icons/fa';
 import './Hero.css';
 import profilepic from '../../assets/pic.jpeg';
-import CV from '../../assets/Preethi_Kotturu_SDE.pdf';
+import CV from '../../assets/KrishnaK.pdf';
 import leetcodeIcon from '../../assets/leetcode-dark.png';
 
 const Hero = () => {
@@ -12,10 +12,11 @@ const Hero = () => {
   const [charIndex, setCharIndex] = useState(0);
 
   const roles = [
-    'Software Developer',
-    'Full Stack Developer',
-    'AI Engineer',
-    'Problem Solver'
+    'Data Analyst',
+    'Data Scientist',
+    'Machine Learning Engineer',
+    'Financial Analyst',
+    'Business Analyst'
 
   ];
 
@@ -58,7 +59,7 @@ const Hero = () => {
     <section className="hero section" id="home">
       <div className="hero-content">
         <h2 className="hero-greeting">Hello, I'm</h2>
-        <h1 className="hero-name">Preethi Kotturu</h1>
+        <h1 className="hero-name">Krishna Kanth</h1>
         
         <div className="typing-container">
           <span className="typing-text">{text}</span>
@@ -66,8 +67,8 @@ const Hero = () => {
         </div>
 
         <p className="hero-description">
-          Passionate software developer crafting innovative solutions with modern technologies.
-          Specialized in full-stack development and artificial intelligence, turning ideas into reality.
+        Data enthusiast transforming raw data into meaningful insights and compelling dashboards. 
+        I turn numbers into clear stories that help teams make confident, data-driven decisions.
         </p>
 
         <div className="hero-buttons">
@@ -80,24 +81,24 @@ const Hero = () => {
         </div>
 
         <div className="social-links">
-          <a href="https://github.com/Preethi0602" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <a href="https://github.com/Mpkrishnakanth" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <FaGithub />
           </a>
-          <a href="https://www.linkedin.com/in/preethik02/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/krishnakanthmp/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <FaLinkedin />
           </a>
-          <a
-             href="https://leetcode.com/u/MysticMuggle934/"
+          {/* <a
+             href="https://leetcode.com/u/"
              target="_blank"
              rel="noopener noreferrer"
              aria-label="LeetCode"
              className="leetcode-link"
           >
            <img src={leetcodeIcon} alt="LeetCode" />
-         </a>
+         </a>*/ }
 
          
-          <a href="mailto:kotturupreethi@gmail.com" aria-label="Email">
+          <a href="mailto:kmarkondapatnaikuni@gmail.com" aria-label="Email">
             <FaEnvelope />
           </a>
         </div>

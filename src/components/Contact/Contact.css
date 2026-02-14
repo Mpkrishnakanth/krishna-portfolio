@@ -1,156 +1,205 @@
+/* ============================
+   CONTACT SECTION - FINAL VERSION
+   Navy / Neon / Yellow Theme
+   Mobile-friendly fixes included
+   ============================ */
 
-.contact-section {
-    background: rgba(255, 255, 255, 0.02);
+   .contact-section {
+    background: linear-gradient(180deg, rgba(15,23,36,0.85), rgba(6,7,20,0.75));
     border-radius: var(--radius-lg);
     padding: 4rem 3rem;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(11, 59, 102, 0.25);
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 4rem;
+    gap: 3rem;
     align-items: center;
+    box-shadow: 0 20px 50px rgba(11, 59, 102, 0.35);
+    overflow: hidden; /* keep large animation contained */
   }
   
-  
-  #contact {
-    background-image: url('/src/assets/contactbg.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-  
-    position: relative;
-    color: #3E2A52; 
-  }
-  
-
+  /* Put content above background elements */
   #contact > * {
     position: relative;
-    z-index: 1;
+    z-index: 2;
   }
   
+  /* ============================
+     LEFT SIDE - TEXT
+     ============================ */
   
   #contact .contact-info h2,
   #contact .contact-info h1 {
-    color: #2B1B3D; 
-    margin: 0 0 1rem 0;
+    color: var(--accent-yellow);
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    line-height: 1.05;
   }
   
-
   #contact .contact-info p {
-    color: #3E2A52;
+    color: var(--text-secondary);
     margin-bottom: 2rem;
     line-height: 1.8;
-    font-size: 1.1rem;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    font-size: 1.05rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
   
-
+  /* Contact items container */
   #contact .contact-details {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 1.25rem;
+    width: 100%;
   }
   
- 
+  /* Each contact row */
   #contact .contact-item {
     display: flex;
     align-items: center;
     gap: 1rem;
+    width: 100%;
   }
   
- 
+  /* Icon circle */
   #contact .contact-icon {
-    width: 50px;
-    height: 50px;
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.30); 
+    background: linear-gradient(135deg, var(--accent-navy), rgba(6,7,20,0.95));
     border-radius: 50%;
-    font-size: 1.2rem;
-    color: #7A1E6C;
-    border: 1px solid rgba(43, 27, 61, 0.12);
+    border: 2px solid rgba(255,213,74,0.15);
+    color: var(--accent-yellow);
+    box-shadow: 0 0 15px rgba(255,213,74,0.25), 0 0 35px rgba(0,255,209,0.1);
+    transition: transform 0.25s ease;
     flex-shrink: 0;
   }
   
- 
   #contact .contact-icon svg {
-    width: 20px;
-    height: 20px;
-    color: #7A1E6C;
+    width: 26px;
+    height: 26px;
     fill: currentColor;
   }
   
-  
-  #contact .contact-text {
-    display: flex;
-    flex-direction: column;
+  /* Hover lift */
+  #contact .contact-item:hover .contact-icon {
+    transform: translateY(-6px);
   }
   
+  /* ============================
+     LABEL + VALUE (DESKTOP)
+     ============================ */
   
+  /* label style */
   #contact .contact-text .contact-label,
   #contact .contact-text strong {
-    color: #24162F; 
-    font-weight: 700;
+    color: var(--accent-yellow);
+    font-weight: 800;
     font-size: 1rem;
-    margin-bottom: 0.15rem;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    white-space: nowrap; /* keep label together with colon on wide screens */
   }
   
- 
+  /* value style */
   #contact .contact-text .contact-value,
   #contact .contact-text span,
   #contact .contact-text a {
-    color: #2B1B3D; 
-    font-weight: 500;
-    font-size: 0.95rem;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: 1rem;
     text-decoration: none;
-    text-shadow: 0 1px 1px rgba(0,0,0,0.04);
+    overflow-wrap: anywhere; /* allow long email/urls to break */
+    word-break: break-word;
   }
   
-  
-  #contact .contact-text a {
-    transition: color 200ms ease, text-decoration 200ms ease;
-  }
-  
+  /* hover state for links */
   #contact .contact-text a:hover {
-    color: var(--accent-darkpink);
+    color: var(--accent-orange);
     text-decoration: underline;
   }
   
-  
-  #contact .contact-text .muted {
-    color: #4B2F6B;
-    font-weight: 500;
+  /* Layout: place label and value inline on desktop */
+  #contact .contact-text {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 6px;
+    width: 100%;
   }
   
-
+  /* Add colon automatically after the label */
+  #contact .contact-text .contact-label::after,
+  #contact .contact-text strong::after {
+    content: ":";
+    margin-left: 2px;
+    margin-right: 6px;
+    color: var(--accent-yellow);
+  }
+  
+  /* If you prefer labels to be same width for vertical alignment,
+     uncomment and adjust width. Keeping commented for flexible layout.
+  #contact .contact-text .contact-label,
+  #contact .contact-text strong {
+    display: inline-block;
+    width: 110px;
+  }
+  */
+  
+  /* ============================
+     RIGHT SIDE - FLYING ICON
+     ============================ */
   
   #contact .contact-animation {
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
+    width: 100%;
   }
   
-
+  /* Neon Flying Plane — visible and contained */
   #contact .floating-icon {
-    font-size: 15rem;
-    opacity: 0.08;
-    animation: float-slow 8s ease-in-out infinite;
-    color: var(--accent-cyan);
+    font-size: 16rem;
+    line-height: 1;
+    position: relative;
+    display: inline-block;
+  
+    background: linear-gradient(135deg, var(--accent-neon), var(--accent-yellow), var(--accent-orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  
+    opacity: 0.95;
+  
+    text-shadow:
+      0 0 20px rgba(0,255,209,0.7),
+      0 0 40px rgba(255,213,74,0.5),
+      0 0 80px rgba(255,138,43,0.4);
+  
+    animation: float-neon 6s ease-in-out infinite, glow-pulse 4s ease-in-out infinite;
+    pointer-events: none; /* don't interfere with touch */
   }
   
-  
-  @keyframes float-slow {
-    0%, 100% {
-      transform: translateY(0) rotate(0deg);
-    }
-    50% {
-      transform: translateY(-30px) rotate(10deg);
-    }
+  /* float motion */
+  @keyframes float-neon {
+    0% { transform: translateY(0px) rotate(-3deg); }
+    50% { transform: translateY(-35px) rotate(3deg); }
+    100% { transform: translateY(0px) rotate(-3deg); }
   }
   
-
+  /* glow pulse */
+  @keyframes glow-pulse {
+    0%,100% { filter: drop-shadow(0 0 15px rgba(0,255,209,0.6)); }
+    50% { filter: drop-shadow(0 0 40px rgba(255,213,74,0.8)); }
+  }
+  
+  /* ============================
+     RESPONSIVE / MOBILE BEHAVIOR
+     Switch to stacked label/value so long values wrap properly
+     ============================ */
+  
   @media (max-width: 1024px) {
     .contact-section {
       grid-template-columns: 1fr;
@@ -158,34 +207,91 @@
       padding: 3rem 2rem;
     }
   
+    /* smaller plane */
     #contact .floating-icon {
       font-size: 10rem;
+      margin-top: 8px;
+    }
+  
+    /* tighten icon size */
+    #contact .contact-icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+    }
+  
+    /* make contact rows wrap and keep good spacing */
+    #contact .contact-item {
+      align-items: flex-start;
+      gap: 1rem;
+    }
+  
+    /* On mobile, stack label above value to avoid overflow */
+    #contact .contact-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+  
+    /* smaller typography */
+    #contact .contact-text .contact-label,
+    #contact .contact-text strong {
+      font-size: 0.98rem;
+    }
+  
+    #contact .contact-text .contact-value,
+    #contact .contact-text span,
+    #contact .contact-text a {
+      font-size: 0.98rem;
     }
   }
   
-  @media (max-width: 768px) {
+  /* extra small phones */
+  @media (max-width: 480px) {
     .contact-section {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-      padding: 3rem 2rem;
-    }
-  
-    #contact .contact-info h2 {
-      font-size: 2rem;
-    }
-  
-    #contact .contact-info p {
-      font-size: 1rem;
+      padding: 2rem 1.25rem;
     }
   
     #contact .floating-icon {
-      font-size: 8rem;
+      font-size: 7rem;
+      margin-top: 8px;
+    }
+  
+    #contact .contact-icon {
+      width: 48px;
+      height: 48px;
+      min-width: 48px;
+    }
+  
+    #contact .contact-info h2,
+    #contact .contact-info h1 {
+      font-size: 1.6rem;
+    }
+  
+    #contact .contact-text .contact-label,
+    #contact .contact-text strong {
+      font-size: 0.95rem;
+    }
+  
+    #contact .contact-text .contact-value,
+    #contact .contact-text span,
+    #contact .contact-text a {
+      font-size: 0.95rem;
     }
   }
   
- 
+  /* Accessibility focus styles */
   #contact a:focus {
-    outline: 3px solid rgba(122, 30, 108, 0.18);
+    outline: 3px solid rgba(255,213,74,0.14);
     outline-offset: 3px;
+    border-radius: 6px;
+  }
+  
+  /* Micro interactions */
+  #contact .contact-item:focus-within .contact-icon,
+  #contact .contact-item:active .contact-icon {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(11,59,102,0.45), 0 4px 12px rgba(0,255,209,0.04);
   }
   

@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaLaptopCode, FaRobot, FaDatabase, FaCloud } from 'react-icons/fa';
+import { FaLaptopCode, FaChartBar, FaDatabase, FaCloud, FaTools } from 'react-icons/fa';
 import './Skills.css';
 
 const Skills = () => {
@@ -9,86 +9,92 @@ const Skills = () => {
       category: 'Programming Languages',
       icon: <FaLaptopCode />,
       skills: [
-        'C',
-        'C++',
-        'C#',
-        'JavaScript',
-        'Java',
         'Python',
-        'PowerShell',
-        'Bash',
+        'Java',
+        'JavaScript',
+        'R',
         'MATLAB'
       ]
     },
     {
       id: 2,
-      category: 'Machine Learning & AI Engineering',
-      icon: <FaRobot />,
+      category: 'Data Analysis & Analytics',
+      icon: <FaChartBar />,
       skills: [
-        'PyTorch',
-        'TensorFlow',
-        'Keras',
-        'Scikit-learn',
-        'Pandas',
-        'NumPy',
-        'ResNet',
-        'CNN',
-        'OpenCV',
-        'Neural Networks',
-        'Deep Learning'
+        'Statistical Analysis',
+        'Data Visualization',
+        'SQL Querying',
+        'Python Analytics',
+        'Business Intelligence',
+        'KPI Tracking',
+        'Reporting',
+        'Analytics Insights',
+        'Pricing Structures'
       ]
     },
     {
       id: 3,
-      category: 'Generative AI & NLP',
-      icon: <FaRobot />,
+      category: 'Libraries & Analytical Tools',
+      icon: <FaTools />,
       skills: [
-        'Transformers',
-        'LangChain',
-        'RAG',
-        'LLMs',
-        'Fine-Tuning',
-        'Prompt Engineering',
-        'Language Modeling',
-        'NLP',
-        'AI Agents'
+        'Pandas'
       ]
     },
     {
       id: 4,
-      category: 'Databases, Tools, OS & Other Concepts',
+      category: 'Databases & Data Warehousing',
       icon: <FaDatabase />,
       skills: [
-        'PostgreSQL',
-        'MongoDB',
-        'Git / GitHub',
-        'Linux',
-        'Docker',
-        'Kubernetes',
-        'Terraform',
-        'Jenkins',
-        'Windows',
-        'MacOS',
-        'Linux / Unix',
-        'RTOS',
-        'Cloud computing (AWS)'
+        'MySQL',
+        'NoSQL',
+        'Oracle',
+        'Amazon Redshift'
       ]
     },
     {
       id: 5,
-      category: 'Web Development',
+      category: 'BI & Visualization Tools',
+      icon: <FaChartBar />,
+      skills: [
+        'Power BI',
+        'Tableau',
+        'Amazon QuickSight',
+        'MS Excel'
+      ]
+    },
+    {
+      id: 6,
+      category: 'Cloud & Platforms',
       icon: <FaCloud />,
       skills: [
+        'AWS',
+        'Google Colab'
+      ]
+    },
+    {
+      id: 7,
+      category: 'Web Development',
+      icon: <FaLaptopCode />,
+      skills: [
         'HTML',
-        'CSS',
-        'XML',
-        'ReactJS',
-        'Node.js',
-        'Express.js',
-        'JSON',
-        'Spring Boot',
-        'Spring Framework',
-        'REST APIs'
+        'CSS'
+      ]
+    },
+    {
+      id: 8,
+      category: 'Version Control',
+      icon: <FaTools />,
+      skills: [
+        'GitHub'
+      ]
+    },
+    {
+      id: 9,
+      category: 'Productivity Tools',
+      icon: <FaTools />,
+      skills: [
+        'MS Office',
+        'MS Word'
       ]
     }
   ];
@@ -109,8 +115,9 @@ const Skills = () => {
                 {category.category}:
               </h3>
 
-              {/* Resume-style comma-separated list */}
-              <p className="skill-list">{category.skills.join(', ')}</p>
+              <p className="skill-list">
+                {category.skills.join(', ')}
+              </p>
             </div>
           ))}
         </div>

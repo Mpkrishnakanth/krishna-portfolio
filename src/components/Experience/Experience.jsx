@@ -3,7 +3,8 @@ import './Experience.css';
 
 
 import asuLogo from '../../assets/asu.png';
-import broadridgeLogo from '../../assets/brlogo.png';
+import broadridgeLogo from '../../assets/acc.png';
+import smartLogo from '../../assets/smb.jpeg';
 
 
 const Experience = () => {
@@ -12,37 +13,37 @@ const Experience = () => {
       id: 1,
       company: 'Arizona State University',
       role: 'Graduate Teaching Assistant',
-      duration: 'Aug 2025 - Present',
+      duration: 'December 2024 - May 2026',
       logo: asuLogo,
       responsibilities: [
-        'Lead instruction for Information Assurance and Security under Prof. Stephen S. Yau. Deliver interactive sessions to 80+ students per semester.',
-        'Create customized learning materials improving student performance on security assessments. Conduct graduate research on cybersecurity frameworks for thesis work.',
-        'Provide personalized mentorship in information assurance principles.'
+        'Serving as a Teaching Associate for the Information Assurance and Security course, leading interactive sessions, developing targeted educational resources, and offering personalized guidance to enhance student understanding of cybersecurity principles and analytics insights.',
+        
       ]
     },
     {
       id: 2,
-      company: 'Broadridge Financial Solutions',
-      role: 'Software Developer Engineer',
-      duration: 'Jul 2023 - Jul 2024',
+      company: 'Accenture',
+      role: 'Data Analyst',
+      duration: 'Jun 2021 - Jun 2024',
       logo: broadridgeLogo,
       responsibilities: [
-        'Engineered JavaScript and PowerShell automation scripts that reduced client report navigation time by 75% for 50,000+ financial reports, saving analysts 20+ hours per week across 10+ client accounts.',
-        'Automated error detection and data validation workflows using Python and PowerShell, eliminating 65% of manual data processing tasks and reducing data accuracy errors from 12% to 2% across 500K+ transaction records.',
-        'Optimized report mining pipeline using Monarch Pro achieving 90% success rate, reducing processing time from 6 hours to 45 minutes per batch and enabling 50% faster report delivery to enterprise clients.',
-        'Led knowledge transfer sessions for 5+ developers and collaborated with distributed US-based teams to deliver customized reporting solutions that improved system reliability by 40%.'
+        'Collaborated with logistics and operations teams to understand reporting needs and analyze data from TMS and WMS systems, including pricing structures, improving data accuracy and usability by 25%',
+        'Used SQL to pull data from complex databases and built Tableau dashboards that provided analytics insights to track shipment performance, delivery timelines, and costs, cutting reporting time by 20%',
+        'Cleaned and prepared data using Excel (Power Query) for ad-hoc analysis, supporting insights into carrier rates, zones, dimensional weight, and additional charges, which improved cost visibility by 15%',
+        'Helped transition reporting from legacy systems to modern BI tools, making data easier to access and increasing self-service reporting adoption by 30%, and enhanced analytics insights across teams.'
       ]
     },
     {
       id: 3,
-      company: 'Broadridge Financial Solutions',
-      role: 'Software Development Engineer Intern',
-      duration: 'Jan 2023 - Jun 2023',
-      logo: broadridgeLogo,
+      company: 'SmartBridge',
+      role: 'Data Analyst Intern',
+      duration: 'May 2020 - September 2020',
+      logo: smartLogo,
       responsibilities: [
-        'Developed Java-based AWS Lambda functions to automate billing workflows processing 100K+ monthly transactions, reducing manual billing errors by 80% and decreasing processing time from 2 days to 4 hours.',
-        'Architected serverless billing system using S3, DynamoDB, SNS, and SQS that scaled to handle 3x transaction volume during peak periods while maintaining 99.9% uptime.',
-        'Created comprehensive technical documentation and system design diagrams reducing onboarding time for new developers by 15% and decreasing support tickets by 25%.'
+        'Built and maintained over 10 dashboards and automated reports using Power BI and Excel, reducing reporting turnaround time by 30% and enhancing access to real-time business insights.',
+        'Structured clear and interactive visualizations to present key trends, KPIs, and business performance metrics, improving stakeholder understanding and engagement by 35%',
+        'Collaborated with sales, operations, and finance teams to support over 15 ongoing and ad hoc reporting needs, leveraging pricing structures analysis and improving cross-functional data usage efficiency by 40% while ensuring 98% accuracy through thorough data cleaning, validation, and transformation processes',
+        'Prepared and delivered weekly summaries and visual reports via PowerPoint for leadership, helping improve data-driven decision-making processes by 20%.'
       ]
     }
   ];
@@ -51,7 +52,7 @@ const Experience = () => {
     <section className="experience section" id="experience">
       <div className="section-header">
         <h2 className="section-title">Work Experience</h2>
-        <p className="section-subtitle">My professional journey and achievements</p>
+        <p className="section-subtitle">Professional journey</p>
       </div>
 
       <div className="timeline">

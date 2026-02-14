@@ -2,7 +2,7 @@ import React from 'react';
 import './Education.css';
 
 import asuLogo from '../../assets/asu.png';
-import nitLogo from '../../assets/jntu.png';
+import nitLogo from '../../assets/gtm (1).jpg';
 
 
 const Education = () => {
@@ -10,20 +10,20 @@ const Education = () => {
     {
       id: 1,
       school: 'Arizona State University',
-      degree: 'Master of Science in Computer Science',
+      degree: 'Master of Science in Data Science, Analytics and Engineering',
       duration: 'Aug 2024 - May 2026',
       logo: asuLogo,
       description:
-        'Relevant coursework: Artificial Intelligence, Machine Learning, Cloud Computing, Software Engineering.'
+        'Relevant coursework: Data Mining, Data Visualization, Analytics for Business, Statistical Machine Learning, Predictive Analytics.'
     },
     {
       id: 2,
-      school: 'National Institute of Technology Jamshedpur',
-      degree: 'Bachelor of Technology in Electronics & Communications Engineering',
-      duration: 'Aug 2019 - May 2023',
+      school: 'Gandhi Institute of Technology and Management, Visakhapatnam',
+      degree: 'Bachelor of Technology in Computer Science and Engineering',
+      duration: 'April 2017 - May 2021',
       logo: nitLogo,
       description:
-        'Relevant coursework: Data Structures and Algorithms, Computer Networks, Object-Oriented Programming, RTOS.'
+        'Relevant coursework: Data Structures and Algorithms, Computer Networks, Object-Oriented Programming, Artificial Intelligence, Software Engineering.'
     }
   ];
 

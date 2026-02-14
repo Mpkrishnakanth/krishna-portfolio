@@ -10,15 +10,15 @@ const Contact = () => {
       id: 1,
       icon: <FaEnvelope />,
       label: 'Email',
-      value: 'kotturupreethi@gmail.com',
-      link: 'mailto:kotturupreethi@gmail.com'
+      value: 'kmarkondapatnaikuni@gmail.com',
+      link: 'mailto:kmarkondapatnaikuni@gmail.com'
     },
     {
       id: 2,
       icon: <FaPhone />,
       label: 'Phone',
-      value: '+1 (480) 455-7633',
-      link: 'tel:+14804557633'
+      value: '+1 (602) 587 6990 ',
+      link: 'tel:+16025876990'
     },
     {
       id: 3,
@@ -35,8 +35,8 @@ const Contact = () => {
         <div className="contact-info">
           <h2>Let's Work Together</h2>
           <p>
-            I'm always interested in hearing about new projects and opportunities.
-            Whether you have a question or just want to say hi, feel free to reach out!
+          I’m always open to learning about new projects and opportunities.
+          If you have a question or simply want to connect, don’t hesitate to reach out!
           </p>
 
           <div className="contact-details">

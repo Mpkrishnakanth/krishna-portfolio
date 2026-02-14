@@ -35,7 +35,7 @@ function App() {
       
       {/* Footer */}
       <footer className="footer">
-        <p>© 2026 @ Preethi Kotturu 🎀</p>
+        <p>© Krishna Kanth</p>
       </footer>
     </div>
   );

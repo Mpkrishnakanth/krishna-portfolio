@@ -5,23 +5,35 @@ const Certificates = () => {
   const certificates = [
     {
       id: 1,
-      title: 'Machine Learning using Python',
-      issuer: 'IBM',
-      date: 'Issued: Jan 2026'
+      title: 'Data Analytics Essentials',
+      issuer: 'Cisco',
+      date: 'Issued: Feb 2026'
     },
    
     {
       id: 2,
-      title: 'Career Essentials for Generative AI',
-      issuer: 'Microsoft',
-      date: 'Issued: Dec 2025'
+      title: 'Introduction to Career Skills in Data Analytics',
+      issuer: 'Linkedin',
+      date: 'Issued: Jan 2026'
     },
    
     {
       id: 3,
-      title: 'Docker Foundations Professional Certificate',
-      issuer: 'Docker',
-      date: 'Issued: Dec 2025'
+      title: 'Using Databases for Python',
+      issuer: 'Coursera',
+      date: 'Issued: Jun 2020'
+    },
+    {
+      id:4,
+      title: 'Python for Everybody',
+      issuer: 'Coursera',
+      date: 'Issued: Jun 2020'
+    },
+    {
+      id:5,
+      title:'SQL',
+      issuer:'Skillnation',
+      date:'Aug 2022'
     }
     
   ];
@@ -30,7 +42,7 @@ const Certificates = () => {
     <section className="certificates section" id="certificates">
       <div className="section-header">
         <h2 className="section-title">Certifications</h2>
-        <p className="section-subtitle">Professional certifications and achievements</p>
+        <p className="section-subtitle">Professional certifications</p>
       </div>
 
       <div className="certificates-grid">
